@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more event</title>
+</head>
+<body>
+    <button id="btn-mouse">order now</button>
+    <input id="input-Element" placeholder="your name" type="text">
+    <script>
+        document.getElementById('btn-mouse').addEventListener('mouseenter',function(){
+                // console.log('even triggered')
+
+        })
+        document.getElementById('btn-mouse').addEventListener('mousemove',function(){
+                // console.log('even triggered')
+
+        })
+        document.getElementById('btn-mouse').addEventListener('mouseout',function(){
+                // console.log('even triggered')
+
+        })
+
+        document.getElementById('input-Element').addEventListener('focus', function(){
+            // console.log('baba kaba')
+        })
+        document.getElementById('input-Element').addEventListener('keydown', function(){
+            // console.log('typing')
+        })
+        document.getElementById('input-Element').addEventListener('keydown', function(event){
+            // console.log('typing',event)
+        })
+        document.getElementById('input-Element').addEventListener('keydown', function(event){
+            // console.log('typing',event.target)
+        })
+        document.getElementById('input-Element').addEventListener('keydown', function(event){
+            // console.log('typing',event.target.value)
+        })
+
+        document.getElementById('input-Element').addEventListener('keyup', function(event){
+            console.log('typing',event.target.value)
+        })
+
+
+    
+      
+    </script>
+    
+</body>
+</html>

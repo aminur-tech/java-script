@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add comment</title>
+    <style>
+        p{
+            border: 2px solid green;
+            background-color: aquamarine;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>create a comment section</h1>
+    <div id="addComment">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis eius laboriosam consectetur minima iusto quod excepturi dolore rem ducimus? Fugit soluta consequuntur totam consectetur harum ad earum. Quo, nam ea!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sint doloremque ea saepe! Totam tenetur voluptate ab veritatis quisquam at omnis, nulla quod voluptatibus perspiciatis eaque tempore. Tenetur sint illo dolor.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic maiores placeat soluta temporibus quisquam. Cumque, atque. Adipisci deleniti, assumenda similique repellat voluptas nesciunt dicta pariatur, quaerat porro, amet mollitia ipsa!</p>
+    </div>
+    <textarea name="" id="textareaSection" cols="60" rows="10"></textarea><br><br>
+    <button id="btn-comment">post comment</button>
+
+    <script>
+        document.getElementById('btn-comment').addEventListener('click',function(){
+
+            const textareaSection = document.getElementById('textareaSection')
+            // console.log(textareaSection)
+            const newComment = textareaSection.value;
+            // console.log(textValue)
+            const addComment = document.getElementById('addComment')
+            // console.log(addComment)
+
+            const commentP = document.createElement('p')
+            commentP.innerText = newComment;
+
+            // addComment parent ar mordo child hesaba add hobs
+            addComment.appendChild(commentP)
+
+            textareaSection.value ='';
+
+
+        })
+    </script>
+</body>
+</html>

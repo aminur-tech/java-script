@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>even-buble</title>
+    <style>
+        body {
+            border: 2px solid red;
+            padding: 10px;
+        }
+
+        section {
+            border: 2px solid blue;
+            padding: 10px;
+        }
+
+        ol {
+        
+            padding: 10px;
+        }
+
+        li {
+            border: 2px solid gold;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body id="body-item">
+    <h1>Explore Even buble</h1>
+    <section id="section-item">
+        <h3>list of things</h3>
+        <ol id="list-item">
+            <li id="item-1">Lorem, ipsum.</li>
+            <li id="item-2">Quasi, ratione!</li>
+            <li id="item-3">Quos, reiciendis!</li>
+            <li id="item-4">Sit, cumque.</li>
+            <li id="item-5">Placeat, libero.</li>
+            <li id="item-6">Non, quae!</li>
+        </ol>
+    </section>
+
+    <script>
+        // item-2
+        document.getElementById('item-2')
+            .addEventListener('click', function(){
+                console.log('item-2 is boss')
+                 event.stopImmediatePropagation()
+            })
+        // ol
+        document.getElementById('list-item')
+            .addEventListener('click', function(event){
+                console.log('ol is hero')
+                 event.stopPropagation()
+            })
+        //section
+        document.getElementById('section-item')
+            .addEventListener('click', function(event){
+                console.log('section is section')
+             
+
+            })
+            // body
+        document.getElementById('body-item')
+            .addEventListener('click', function(event){
+                console.log('body is body')
+                  
+            })
+    </script>
+</body>
+
+</html>

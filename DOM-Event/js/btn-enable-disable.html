@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>btn enable disable</title>
+</head>
+<body>
+    <h1>This is btn enable disable</h1>
+    <input id="text-area" placeholder="write here" type="text">
+    <button id="btn-delete" disabled >delete</button>
+
+    <script>
+        document.getElementById('text-area').addEventListener('keyup',function(event){
+            const text = event.target.value;
+            const btnDelete = document.getElementById('btn-delete',text)
+            if(text === 'delete'){
+                btnDelete.removeAttribute('disabled')
+            }
+            else{
+                btnDelete.setAttribute('disabled', true)
+            }
+        })
+    </script>
+    
+</body>
+</html>

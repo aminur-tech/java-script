@@ -1,0 +1,16 @@
+.foreign{
+    color : red;
+}
+
+#getFood{
+    color: aqua;
+}
+.bg{
+    background-color: aqua;
+}
+
+.section-card{
+    background-color: blueviolet;
+    border: 2px solid green;
+    margin-bottom: 10px;
+}
